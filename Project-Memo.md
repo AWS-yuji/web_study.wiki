@@ -36,3 +36,5 @@ $ git checkout master # masterブランチへ移動
 $ git merge develop # developブランチをmasterブランチに取り込む
 $ git push origin master # feature/(任意の名称)ブランチの内容をoriginへアップロード
 ```
+
+参考：[git develop, feature branch作成からmergeするまで](https://qiita.com/Naoki206/items/e5520453f92dcd4274f1)
