@@ -7,4 +7,5 @@
 | release	 | 次にリリースするものを置くブランチ	 | develop	 | develop, master |
 | feature-*	 | 新機能開発中に使うブランチ	 | develop	 | develop |
 | hotfix-*	 | 公開中のもののバグ修正用ブランチ	 | master	 | develop, master |
+
 参考：[Gitのブランチモデルについて](https://qiita.com/y-okudera/items/0b57830d2f56d1d51692)
