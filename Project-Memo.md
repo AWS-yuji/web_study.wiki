@@ -10,6 +10,17 @@
 
 参考：[Gitのブランチモデルについて](https://qiita.com/y-okudera/items/0b57830d2f56d1d51692)
 
+## ブランチからローカルへのダウンロード
+```
+$ cd XXXXXXXX  #ローカルの任意のディレクトリに移動
+$ git clone git@github.com:AWS-yuji/web_study.git #github からダウンロード
+
+$ npm install  #Reactのインストール・反映
+$ npm run build
+$ npm start
+→起動すれば成功
+```
+
 ## ブランチの作成方法
 ### featureの作成
 ```
